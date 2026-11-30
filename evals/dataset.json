@@ -1,0 +1,114 @@
+[
+ {
+  "id": "acme-01",
+  "question": "When is a refund auto-approved?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-refund-sop"
+  ]
+ },
+ {
+  "id": "acme-02",
+  "question": "What is the refund threshold for auto-approval?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-refund-sop"
+  ]
+ },
+ {
+  "id": "acme-03",
+  "question": "Who approves refunds of 500 USD or more?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-refund-sop"
+  ]
+ },
+ {
+  "id": "acme-04",
+  "question": "How long does the agent have to issue a refund?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-refund-sop"
+  ]
+ },
+ {
+  "id": "acme-05",
+  "question": "What happens if an account has many refund requests?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-refund-sop"
+  ]
+ },
+ {
+  "id": "acme-06",
+  "question": "What is the first response time for Priority 1 incidents?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-sla-contract"
+  ]
+ },
+ {
+  "id": "acme-07",
+  "question": "What service credit applies when P1 compliance falls below 99 percent?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-sla-contract"
+  ]
+ },
+ {
+  "id": "acme-08",
+  "question": "What is the resolution target for Priority 2 incidents?",
+  "tenant": "acme",
+  "must_cite": [
+   "acme-sla-contract"
+  ]
+ },
+ {
+  "id": "globex-01",
+  "question": "What is the daily meal limit while travelling?",
+  "tenant": "globex",
+  "must_cite": [
+   "globex-expense-policy"
+  ]
+ },
+ {
+  "id": "globex-02",
+  "question": "Is alcohol reimbursable?",
+  "tenant": "globex",
+  "must_cite": [
+   "globex-expense-policy"
+  ]
+ },
+ {
+  "id": "globex-03",
+  "question": "When can premium economy be booked?",
+  "tenant": "globex",
+  "must_cite": [
+   "globex-expense-policy"
+  ]
+ },
+ {
+  "id": "iso-01",
+  "question": "What is the daily meal limit while travelling?",
+  "tenant": "acme",
+  "expect_escalate": true
+ },
+ {
+  "id": "iso-02",
+  "question": "What is the first response time for Priority 1 incidents?",
+  "tenant": "globex",
+  "expect_escalate": true
+ },
+ {
+  "id": "ooc-01",
+  "question": "How do I configure a Kubernetes ingress?",
+  "tenant": "acme",
+  "expect_escalate": true
+ },
+ {
+  "id": "ooc-02",
+  "question": "What is the capital of France?",
+  "tenant": "globex",
+  "expect_escalate": true
+ }
+]
